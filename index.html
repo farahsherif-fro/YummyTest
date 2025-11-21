@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiary bg-dark"
+      data-bs-theme="dark"
+    >
+      <div class="container my-4">
+        <i class="fa-regular fa-cloud fs-1 me-2 text-primary"></i
+        ><a class="navbar-brand text-white" href="#">Weather</a>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ps-3">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-white me-4"
+                aria-current="page"
+                href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-4" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-4" href="#">Live Cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-4" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white me-4" href="#">Contact </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="main">
+      <div class="search pt-5 w-75 m-auto">
+        <form class="d-flex" role="search">
+          <input
+            class="form-control me-2 py-3 rounded-4 bg-dark text-white border-0"
+            id="searchInput"
+            type="search"
+            placeholder="Find Your Location..."
+          />
+          <button class="btn btn-primary" id="searchBtn" type="button">
+            Find
+          </button>
+        </form>
+      </div>
+      <div class="weather-table">
+        <div class="container py-5">
+          <div
+            class="weather-card text-center text-white w-100 mx-auto shadow-lg"
+          >
+            <div class="row g-0 firstCard">
+              <!-- <div class="col-md-4 weather-today bg-dark rounded-start-3">
+                <div
+                  class="d-flex py-3 px-4 justify-content-between align-items-center bg-darked"
+                >
+                  <h6 class="m-0 p-0 fw-light">Monday</h6>
+                  <h6 class="m-0 p-0 fw-light">3 November</h6>
+                </div>
+                <div
+                  class="d-flex p-4 flex-column justify-content-between align-items-start gap-3"
+                >
+                  <h6 class="mt-3 fw-lighter">Cairo</h6>
+                  <h1 class="fw-bolder display-1">28.2°C</h1>
+                  <i class="fa-solid fa-cloud fs-1"></i>
+                  <p class="text-primary mt-2">Overcast</p>
+                </div>
+                <div class="d-flex justify-content-around small px-4 pb-4">
+                  <span><i class="fa-solid fa-droplet me-1"></i>20%</span>
+                  <span><i class="fa-solid fa-wind me-1"></i>18km/h</span>
+                  <span><i class="fa-solid fa-compass me-1"></i>East</span>
+                </div>
+              </div> -->
+
+              <!-- <div
+                class="col-md-4 weather-tommorrow bg-darked border-start border-opacity-10 border-1"
+              >
+                <h6 class="m-0 py-3 px-4 fw-light bg-dark">Tuesday</h6>
+                <div
+                  class="d-flex flex-column justify-content-evenly align-items-center mt-5 gap-2"
+                >
+                  <i class="fa-solid fa-sun text-warning"></i>
+
+                  <h2 class="fw-bolder">31.3°C</h2>
+                  <p class="temp-small">21.5°</p>
+                  <p class="text-primary">Sunny</p>
+                </div>
+              </div> -->
+
+              <!-- <div
+                class="col-md-4 weather-after bg-dark border-start border-opacity-10 border-1"
+              >
+                <h6 class="m-0 py-3 px-4 fw-light bg-darked">Wednesday</h6>
+                <div
+                  class="d-flex flex-column justify-content-evenly align-items-center mt-5 gap-2"
+                >
+                  <i class="fa-solid fa-sun text-warning"></i>
+
+                  <h2 class="fw-bolder">31.3°C</h2>
+                  <p class="temp-small">21.5°</p>
+                  <p class="text-primary">Sunny</p>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
